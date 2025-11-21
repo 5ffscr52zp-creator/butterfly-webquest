@@ -1,36 +1,53 @@
-<!doctype html>
-<html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/style.css"><title>Quiz — Butterfly WebQuest</title></head>
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
 <body>
-<div class="layout">
-  <aside class="sidebar" role="navigation" aria-label="Main menu">
-    <div class="brand"><img src="/assets/logo.webp" alt="Logo"><h2>Butterfly WebQuest</h2></div>
-    <nav>
-      <a href="/index.html">Introduction</a>
-      <a href="/task.html">Task</a>
-      <a href="/process.html">Process</a>
-      <a href="/resources.html">Resources</a>
-      <a href="/evaluation.html">Evaluation</a>
-      <a href="/conclusion.html">Conclusion</a>
-      <a href="/gallery.html">Gallery</a>
-      <a href="/quiz.html" class="active">Quiz</a>
-      <a href="/teacher.html">Teacher</a>
-      <a href="/contact.html">Contact</a>
-    </nav>
-  </aside>
-  <main class="content">
-    <header><h1>Quiz</h1></header>
-    <section class="card" id="quiz-card">
-      <div id="quiz-area">
-        <div id="q-meta">Question <span id="q-num">1</span>/<span id="q-total">1</span></div>
-        <h2 id="q-text"></h2>
-        <div id="q-opts"></div>
-        <div class="row"><button id="next" class="btn">Next</button><div id="timer" class="timer">--</div></div>
-        <div id="q-result" class="mt"></div>
-      </div>
-    </section>
-  </main>
+<header><h1>Quiz</h1></header>
+<nav>
+ <a href="index.html">Home</a>
+ <a href="process.html">Process</a>
+ <a href="gallery.html">Gallery</a>
+ <a href="quiz.html">Quiz</a>
+</nav>
+<div class="container">
+ <div class="card">
+  <h2>Simple Quiz</h2>
+  <div id="quiz"></div>
+ </div>
 </div>
-<script src="/app.js"></script>
+<footer>© Butterfly WebQuest</footer>
+<script>
+const QUESTIONS=[
+ {q:"What is the first stage?",a:"Egg",o:["Caterpillar","Chrysalis","Butterfly"]},
+ {q:"Which stage eats leaves?",a:"Caterpillar",o:["Egg","Butterfly","Chrysalis"]}
+];
+let i=0,score=0;
+function render(){
+ const q=QUESTIONS[i];
+ const root=document.getElementById("quiz");
+ root.innerHTML="<h3>"+q.q+"</h3>";
+ const opts=[q.a,...q.o].sort(()=>Math.random()-0.5);
+ opts.forEach(o=>{
+  let b=document.createElement("button");
+  b.className="btn";
+  b.style.display="block";
+  b.style.margin="10px 0";
+  b.innerText=o;
+  b.onclick=()=>{
+    if(o===q.a){score++;alert("Correct!")} else {alert("Wrong! Correct: "+q.a)}
+    i++;
+    if(i<QUESTIONS.length)render();
+    else root.innerHTML="<h3>Finished! Score: "+score+"</h3>";
+  };
+  root.appendChild(b);
+ });
+}
+render();
+</script>
 </body>
 </html>
