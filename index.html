@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/style.css">
+<title>Butterfly WebQuest — Introduction</title>
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar" role="navigation" aria-label="Main menu">
+    <div class="brand"><img src="/assets/logo.webp" alt="Logo"><h2>Butterfly WebQuest</h2></div>
+    <nav>
+      <a href="/index.html" class="active">Introduction</a>
+      <a href="/task.html">Task</a>
+      <a href="/process.html">Process</a>
+      <a href="/resources.html">Resources</a>
+      <a href="/evaluation.html">Evaluation</a>
+      <a href="/conclusion.html">Conclusion</a>
+      <a href="/gallery.html">Gallery</a>
+      <a href="/quiz.html">Quiz</a>
+      <a href="/teacher.html">Teacher</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+  </aside>
+  <main class="content" id="main">
+    <header class="top">
+      <h1>Introduction</h1>
+      <p class="subtitle">Welcome — this WebQuest will guide students through the life cycle of a butterfly using videos, interactive tasks, quizzes and a gallery.</p>
+    </header>
+
+    <section class="card">
+      <h2>Overview</h2>
+      <p>Good morning, everyone! Today, we'll learn about butterflies! They go through a process called metamorphosis. Starting as tiny eggs, they turn into caterpillars. After a rest in a cozy cocoon, they emerge as beautiful butterflies.</p>
+      <ul>
+        <li>Age: suitable for primary and middle school students</li>
+        <li>Objectives: observe, describe, compare, and evaluate the life stages</li>
+      </ul>
+      <div class="row">
+        <a class="btn" href="/process.html">Start the Process</a>
+        <a class="btn ghost" href="/quiz.html">Take the Quiz</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Featured video</h2>
+      <p>Slow-motion footage with subtitles. If the video doesn't play locally, run a local server (see README).</p>
+      <video controls playsinline preload="metadata" width="720" id="main-video">
+        <source src="/assets/video.mp4" type="video/mp4">
+        <track src="/assets/butterfly_en.vtt" kind="subtitles" srclang="en" label="English" default>
+        Your browser does not support the video tag.
+      </video>
+      <details class="mt"><summary>Transcript (from subtitles)</summary><pre id="transcript">Loading transcript...</pre></details>
+    </section>
+
+    <footer class="site-footer">© Butterfly WebQuest — Interactive learning</footer>
+  </main>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

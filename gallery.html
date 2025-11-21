@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/style.css"><title>Gallery — Butterfly WebQuest</title></head>
+<body>
+<div class="layout">
+  <aside class="sidebar" role="navigation" aria-label="Main menu">
+    <div class="brand"><img src="/assets/logo.webp" alt="Logo"><h2>Butterfly WebQuest</h2></div>
+    <nav>
+      <a href="/index.html">Introduction</a>
+      <a href="/task.html">Task</a>
+      <a href="/process.html">Process</a>
+      <a href="/resources.html">Resources</a>
+      <a href="/evaluation.html">Evaluation</a>
+      <a href="/conclusion.html">Conclusion</a>
+      <a href="/gallery.html" class="active">Gallery</a>
+      <a href="/quiz.html">Quiz</a>
+      <a href="/teacher.html">Teacher</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+  </aside>
+  <main class="content">
+    <header><h1>Gallery</h1></header>
+    <section class="card">
+      <p>Click any image to enlarge.</p>
+      <div class="gallery" id="gallery">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg" alt="Monarch">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Blue_morpho_butterfly.jpg" alt="Blue Morpho">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Papilio_machaon_2013-07-28_18-28.jpg" alt="Swallowtail">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Butterfly_2007-05-05.jpg" alt="Yellow">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Buckeye_Butterfly-27527-2.jpg" alt="Buckeye">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Glasswing_butterfly.jpg" alt="Glasswing">
+      </div>
+    </section>
+  </main>
+</div>
+<!-- lightbox container -->
+<div id="lightbox" class="lightbox" aria-hidden="true"><button id="lb-close" class="lb-close">✕</button><img id="lb-img" src=""><div id="lb-caption"></div></div>
+<script src="/app.js"></script>
+</body>
+</html>

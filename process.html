@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/style.css"><title>Process — Butterfly WebQuest</title></head>
+<body>
+<div class="layout">
+  <aside class="sidebar" role="navigation" aria-label="Main menu">
+    <div class="brand"><img src="/assets/logo.webp" alt="Logo"><h2>Butterfly WebQuest</h2></div>
+    <nav>
+      <a href="/index.html">Introduction</a>
+      <a href="/task.html">Task</a>
+      <a href="/process.html" class="active">Process</a>
+      <a href="/resources.html">Resources</a>
+      <a href="/evaluation.html">Evaluation</a>
+      <a href="/conclusion.html">Conclusion</a>
+      <a href="/gallery.html">Gallery</a>
+      <a href="/quiz.html">Quiz</a>
+      <a href="/teacher.html">Teacher</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+  </aside>
+  <main class="content">
+    <header><h1>Process</h1><p>Follow the stations and complete the tasks at each step.</p></header>
+    <section class="card">
+      <div class="stepper" role="tablist" aria-label="Process steps">
+        <button class="step active" data-step="1">1<br><small>Egg</small></button>
+        <button class="step" data-step="2">2<br><small>Caterpillar</small></button>
+        <button class="step" data-step="3">3<br><small>Chrysalis</small></button>
+        <button class="step" data-step="4">4<br><small>Butterfly</small></button>
+      </div>
+      <div class="progress"><div class="progress-bar" id="proc-bar" style="width:25%"></div></div>
+      <div id="step-content" class="mt"></div>
+    </section>
+  </main>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
